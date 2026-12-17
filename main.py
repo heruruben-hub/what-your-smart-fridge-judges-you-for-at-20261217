@@ -10,7 +10,8 @@ from pathlib import Path
 
 ENTRY = (
     "Family update \u2014 2 AM, fourth opening: the cheesecake hasn't "
-    "changed since 1:52, only his hope has."
+    "changed since 1:52, his dignity expired at 1:59; the cheesecake "
+    "is now in witness protection."
 )
 
 
