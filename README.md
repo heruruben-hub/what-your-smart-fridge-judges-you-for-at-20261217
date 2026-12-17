@@ -1,8 +1,8 @@
 # What Your Smart Fridge Judges You For at 2 AM
 
-[![make.fun](https://img.shields.io/badge/make.fun-competition-blue)](https://make.fun/c/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
-[![Python](https://img.shields.io/badge/Python-stdlib-yellow)](https://make.fun/c/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green)](https://make.fun/c/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
+[![make.fun](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
+[![rank](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/heruruben-hub/what-your-smart-fridge-judges-you-for-at-20261217/rank.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/heruruben-hub/what-your-smart-fridge-judges-you-for-at-20261217/reward.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
 
 A small Python (standard library only) program that writes exactly one
 sentence to `/output/entry.txt`: the message a smart fridge would send to
